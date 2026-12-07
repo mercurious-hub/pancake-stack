@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35977934/README.md)
+[README.md](https://github.com/user-attachments/files/35977975/README.md)
 # 🥞 PancakeStack
 
 프라이팬으로 팬케이크를 뒤집어 던져 접시 위에 높이 쌓는 Processing 게임입니다.
@@ -25,6 +25,7 @@
 ## 사용법
 
 | 조작 | 동작 |
+|---|---|
 | 마우스 누르고 있기 | 힘 게이지 충전. 게이지는 최소~최대 사이를 오가며, 힘이 셀수록 팬이 깊이 내려감 |
 | 마우스 떼기 | 팬이 위로 튕겨 팬케이크를 던짐 |
 | 게임 오버 후 클릭 | 다시 시작 |
